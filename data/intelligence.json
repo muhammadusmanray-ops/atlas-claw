@@ -1,0 +1,16 @@
+{
+    "summary": {
+        "rows": 10,
+        "columns": 5,
+        "type": "Tabular Dataset",
+        "memory_usage": "0.52 KB"
+    },
+    "anomalies": [],
+    "insights": [
+        "Auto-detected Potential Target: 'target'",
+        "High redundancy: 'age' vs 'income' (0.99)",
+        "High redundancy: 'age' vs 'score' (0.94)",
+        "High redundancy: 'income' vs 'score' (0.93)"
+    ],
+    "correlations": {}
+}

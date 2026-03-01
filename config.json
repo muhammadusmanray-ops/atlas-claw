@@ -1,0 +1,7 @@
+{
+  "input_csv": "sample_dataset.csv",
+  "target_column": "target",
+  "data_dir": "data",
+  "models_dir": "models",
+  "output_dir": "output"
+}

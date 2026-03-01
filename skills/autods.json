@@ -1,0 +1,17 @@
+{
+  "name": "AutoDS-Agent",
+  "description": "Autonomous Data Science Agent for cleaning, training, and reporting.",
+  "usage": "Train data science model for [dataset_name]",
+  "executable": "python",
+  "args": ["main_agent.py", "--config", "config.json"],
+  "triggers": [
+    "run data science pipeline",
+    "train hospital dataset",
+    "analyze my csv"
+  ],
+  "permissions": [
+    "terminal",
+    "filesystem",
+    "moltbook"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+    "summary": {
+        "rows": 0,
+        "columns": 0,
+        "type": "unknown"
+    },
+    "anomalies": [],
+    "insights": [
+        "Generic resource '' identified."
+    ],
+    "correlations": {}
+}

@@ -1,0 +1,1817 @@
+2026-02-24 01:30:13,096 - [AutoDS-Enterprise] - INFO - Starting AutoDS-MCP Agent in production mode
+2026-02-24 01:33:40,904 - [AutoDS-Enterprise] - INFO - Final Report available at: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 01:39:16,496 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 01:39:16,497 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 01:39:16,500 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Data Dir: data
+2026-02-24 01:39:16,502 - [AutoDS-Enterprise] - INFO - [1/5] Starting: Data Cleaning & Validation
+2026-02-24 01:39:16,507 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 01:39:59,286 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 42.78s
+2026-02-24 01:39:59,286 - [AutoDS-Enterprise] - INFO - [2/5] Starting: Feature Engineering & Scaling
+2026-02-24 01:39:59,286 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 01:41:00,970 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 61.67s
+2026-02-24 01:41:00,970 - [AutoDS-Enterprise] - INFO - [3/5] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 01:41:00,970 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 01:42:02,325 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 61.35s
+2026-02-24 01:42:02,325 - [AutoDS-Enterprise] - INFO - [4/5] Starting: Model Evaluation & Audit
+2026-02-24 01:42:02,325 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 01:42:09,600 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 7.28s
+2026-02-24 01:42:09,601 - [AutoDS-Enterprise] - INFO - [5/5] Starting: Report Generation & Export
+2026-02-24 01:42:09,601 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 01:42:17,074 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 7.47s
+2026-02-24 01:42:17,074 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 01:42:17,075 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 01:42:17,075 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 01:42:17,075 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 01:49:18,797 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 01:49:18,811 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 01:49:18,863 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Data Dir: data
+2026-02-24 01:49:18,866 - [AutoDS-Enterprise] - INFO - [1/5] Starting: Data Cleaning & Validation
+2026-02-24 01:49:18,901 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 01:49:42,115 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 23.21s
+2026-02-24 01:49:42,117 - [AutoDS-Enterprise] - INFO - [2/5] Starting: Feature Engineering & Scaling
+2026-02-24 01:49:42,117 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 01:49:49,956 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 7.84s
+2026-02-24 01:49:49,957 - [AutoDS-Enterprise] - INFO - [3/5] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 01:49:49,957 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 01:49:57,758 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 7.80s
+2026-02-24 01:49:57,758 - [AutoDS-Enterprise] - INFO - [4/5] Starting: Model Evaluation & Audit
+2026-02-24 01:49:57,758 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 01:50:03,659 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 5.90s
+2026-02-24 01:50:03,659 - [AutoDS-Enterprise] - INFO - [5/5] Starting: Report Generation & Export
+2026-02-24 01:50:03,659 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 01:50:14,027 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 10.37s
+2026-02-24 01:50:14,028 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 01:50:14,028 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 01:50:14,029 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 01:50:14,029 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 02:44:52,885 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 02:44:52,891 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 02:44:52,896 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Data Dir: data
+2026-02-24 02:44:52,898 - [AutoDS-Enterprise] - INFO - [1/5] Starting: Data Cleaning & Validation
+2026-02-24 02:44:52,899 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 02:46:18,178 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 85.28s
+2026-02-24 02:46:18,179 - [AutoDS-Enterprise] - INFO - [2/5] Starting: Feature Engineering & Scaling
+2026-02-24 02:46:18,179 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 02:46:29,820 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 11.64s
+2026-02-24 02:46:29,820 - [AutoDS-Enterprise] - INFO - [3/5] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 02:46:29,821 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 02:46:38,297 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 8.48s
+2026-02-24 02:46:38,297 - [AutoDS-Enterprise] - INFO - [4/5] Starting: Model Evaluation & Audit
+2026-02-24 02:46:38,297 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 02:46:41,357 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 3.06s
+2026-02-24 02:46:41,357 - [AutoDS-Enterprise] - INFO - [5/5] Starting: Report Generation & Export
+2026-02-24 02:46:41,357 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 02:46:48,378 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 7.02s
+2026-02-24 02:46:48,378 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 02:46:48,378 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 02:46:48,378 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 02:46:48,378 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:09:04,082 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 11:09:04,083 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 11:09:04,090 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Task: full
+2026-02-24 11:09:04,090 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 11:09:04,092 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 11:09:50,202 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 46.11s
+2026-02-24 11:09:50,203 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 11:09:50,203 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 11:09:52,436 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.23s
+2026-02-24 11:09:52,437 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 11:09:52,437 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 11:10:36,098 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 43.66s
+2026-02-24 11:10:36,098 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 11:10:36,098 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 11:10:48,168 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 12.07s
+2026-02-24 11:10:48,168 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 11:10:48,168 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 11:10:51,727 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 3.56s
+2026-02-24 11:10:51,728 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 11:10:51,728 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 11:10:57,080 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 5.35s
+2026-02-24 11:10:57,080 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 11:10:57,080 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:10:57,080 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 11:10:57,081 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:16:44,930 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 11:16:44,931 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 11:16:44,933 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Task: full
+2026-02-24 11:16:44,933 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 11:16:44,933 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 11:17:12,672 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 27.74s
+2026-02-24 11:17:12,672 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 11:17:12,672 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 11:17:16,363 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.69s
+2026-02-24 11:17:16,363 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 11:17:16,364 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 11:17:20,230 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 3.87s
+2026-02-24 11:17:20,230 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 11:17:20,230 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 11:17:25,164 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 4.93s
+2026-02-24 11:17:25,164 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 11:17:25,164 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 11:17:28,346 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 3.18s
+2026-02-24 11:17:28,346 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 11:17:28,346 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 11:17:33,371 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 5.02s
+2026-02-24 11:17:33,371 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 11:17:33,371 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:17:33,372 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 11:17:33,372 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:19:49,142 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 11:19:49,143 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 11:19:49,145 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Task: full
+2026-02-24 11:19:49,145 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 11:19:49,145 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 11:20:02,350 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 13.20s
+2026-02-24 11:20:02,352 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 11:20:02,353 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 11:20:06,474 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 4.12s
+2026-02-24 11:20:06,474 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 11:20:06,476 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 11:20:11,082 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 4.61s
+2026-02-24 11:20:11,084 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 11:20:11,084 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 11:20:16,364 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 5.28s
+2026-02-24 11:20:16,364 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 11:20:16,365 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 11:20:19,645 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 3.28s
+2026-02-24 11:20:19,645 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 11:20:19,648 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 11:20:25,560 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 5.91s
+2026-02-24 11:20:25,560 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 11:20:25,562 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:20:25,562 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 11:20:25,562 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:22:22,846 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 11:22:22,846 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 11:22:22,850 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Task: full
+2026-02-24 11:22:22,852 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 11:22:22,854 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 11:22:53,855 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 31.00s
+2026-02-24 11:22:53,858 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 11:22:53,858 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 11:23:14,229 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 20.37s
+2026-02-24 11:23:14,229 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 11:23:14,231 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 11:23:20,203 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 5.97s
+2026-02-24 11:23:20,203 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 11:23:20,203 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 11:23:30,692 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 10.49s
+2026-02-24 11:23:30,692 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 11:23:30,692 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 11:23:34,271 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 3.58s
+2026-02-24 11:23:34,271 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 11:23:34,272 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 11:23:42,172 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 7.90s
+2026-02-24 11:23:42,172 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 11:23:42,173 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:23:42,173 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 11:23:42,173 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:33:58,114 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 11:33:58,121 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 11:33:58,125 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Task: full
+2026-02-24 11:33:58,127 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 11:33:58,127 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 11:34:14,067 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 15.94s
+2026-02-24 11:34:14,067 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 11:34:14,068 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 11:34:32,885 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 18.82s
+2026-02-24 11:34:32,887 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 11:34:32,888 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 11:35:16,414 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 43.53s
+2026-02-24 11:35:16,414 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 11:35:16,414 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 11:35:22,304 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 5.89s
+2026-02-24 11:35:22,304 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 11:35:22,304 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 11:35:25,545 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 3.24s
+2026-02-24 11:35:25,545 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 11:35:25,545 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 11:35:30,657 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 5.11s
+2026-02-24 11:35:30,657 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 11:35:30,657 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 11:35:30,657 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 11:35:30,658 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 12:04:08,653 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 12:04:08,669 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 12:04:08,684 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: sample_dataset.csv | Target: target | Task: full
+2026-02-24 12:04:08,684 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 12:04:08,684 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 12:05:09,301 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 60.62s
+2026-02-24 12:05:09,303 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 12:05:09,303 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 12:05:12,136 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.83s
+2026-02-24 12:05:12,136 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 12:05:12,136 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 12:05:56,876 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 44.74s
+2026-02-24 12:05:56,877 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 12:05:56,878 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 12:06:33,570 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 36.69s
+2026-02-24 12:06:33,570 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 12:06:33,571 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 12:08:06,855 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 93.28s
+2026-02-24 12:08:06,856 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 12:08:06,856 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 12:09:01,968 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 55.11s
+2026-02-24 12:09:01,968 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 12:09:01,968 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 12:09:01,970 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 12:09:01,970 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 15:32:38,549 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 15:32:38,559 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 15:32:38,777 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: C:\Users\muham\Desktop\AutoDS-Hackathon\uploads\screenshot.png | Target: target | Task: full
+2026-02-24 15:32:38,777 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 15:32:38,787 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 15:33:42,150 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 63.36s
+2026-02-24 15:33:42,150 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 15:33:42,150 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 15:33:44,092 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 1.94s
+2026-02-24 15:33:44,094 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 15:33:44,094 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 15:34:00,442 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 16.35s
+2026-02-24 15:34:00,442 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 15:34:00,442 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 15:34:10,382 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 9.94s
+2026-02-24 15:34:10,382 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 15:34:10,382 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 15:34:13,874 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 3.49s
+2026-02-24 15:34:13,874 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 15:34:13,874 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 15:34:21,061 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 7.19s
+2026-02-24 15:34:21,061 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 15:34:21,061 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 15:34:21,061 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 15:34:21,061 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'C:\Users\muham\Desktop\AutoDS-Hackathon\uploads\screenshot.png'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 17:34:42,728 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 17:34:42,770 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 17:34:42,786 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: import pandas as pd import numpy as np  # 500 rows ka heavy data n = 500 data = {     'Age': [np.nan if i%5==0 else np.random.randint(15, 90) for i in range(n)], # 20% missing data     'Income': [np.random.randint(10000, 200000) if i%12!=0 else 5000000 for i in range(n)], # Huge outliers     'Credit_Score': np.random.randint(300, 850, n),     'Debt_Ratio': np.random.uniform(0.1, 0.9, n),     'Previous_Defaults': np.random.randint(0, 5, n),     'Target_Outcome': [] # Logistic logic for target }  # Complex target logic takay model ko mehnat karni paray for i in range(n):     score = (data['Credit_Score'][i] * 0.5) - (data['Debt_Ratio'][i] * 100) - (data['Previous_Defaults'][i] * 50)     data['Target_Outcome'].append(1 if score > 150 else 0)  df = pd.DataFrame(data) file_path = "E:\\Hard_Test_Data.csv" df.to_csv(file_path, index=False) print(f"Hard Test File generated at: {file_path}") | Target: target | Task: full
+2026-02-24 17:34:42,788 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 17:34:42,788 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 17:35:35,860 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 53.07s
+2026-02-24 17:35:35,860 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 17:35:35,861 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 17:36:00,599 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 24.74s
+2026-02-24 17:36:00,600 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 17:36:00,600 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 17:36:12,722 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 12.12s
+2026-02-24 17:36:12,722 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 17:36:12,723 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 17:36:23,960 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 11.24s
+2026-02-24 17:36:23,960 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 17:36:23,960 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 17:36:28,572 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 4.61s
+2026-02-24 17:36:28,573 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 17:36:28,573 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 17:36:47,674 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 19.10s
+2026-02-24 17:36:47,675 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 17:36:47,675 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 17:36:47,675 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 17:36:47,675 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'import pandas as pd import numpy as np  # 500 rows ka heavy data n = 500 data = {     'Age': [np.nan if i%5==0 else np.random.randint(15, 90) for i in range(n)], # 20% missing data     'Income': [np.random.randint(10000, 200000) if i%12!=0 else 5000000 for i in range(n)], # Huge outliers     'Credit_Score': np.random.randint(300, 850, n),     'Debt_Ratio': np.random.uniform(0.1, 0.9, n),     'Previous_Defaults': np.random.randint(0, 5, n),     'Target_Outcome': [] # Logistic logic for target }  # Complex target logic takay model ko mehnat karni paray for i in range(n):     score = (data['Credit_Score'][i] * 0.5) - (data['Debt_Ratio'][i] * 100) - (data['Previous_Defaults'][i] * 50)     data['Target_Outcome'].append(1 if score > 150 else 0)  df = pd.DataFrame(data) file_path = "E:\\Hard_Test_Data.csv" df.to_csv(file_path, index=False) print(f"Hard Test File generated at: {file_path}")'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 20:02:04,717 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 20:02:04,719 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 20:02:04,735 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: Patient_Age,Blood_Pressure,Cholesterol,Glucose_Level,Heart_Rate,Smoking_History,target 45,130,210,110,75,1,1 32,115,180,90,68,0,0 60,145,240,140,82,1,1 25,120,190,95,70,0,0 52,135,225,105,78,1,1 41,128,205,100,72,0,0 38,118,185,92,69,1,0 70,155,260,160,85,0,1 48,132,215,115,76,1,1 35,122,195,98,71,0,0 | Target: target | Task: full
+2026-02-24 20:02:04,737 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 20:02:04,737 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 20:02:29,368 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 24.63s
+2026-02-24 20:02:29,371 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 20:02:29,375 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 20:02:58,187 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 28.81s
+2026-02-24 20:02:58,203 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 20:02:58,204 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 20:03:15,634 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 17.40s
+2026-02-24 20:03:15,634 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 20:03:15,634 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 20:03:20,884 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 5.25s
+2026-02-24 20:03:20,884 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 20:03:20,884 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 20:04:15,512 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 54.63s
+2026-02-24 20:04:15,520 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 20:04:15,521 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 20:04:45,681 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 30.15s
+2026-02-24 20:04:45,683 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 20:04:45,703 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 20:04:45,705 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 20:04:45,732 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'Patient_Age,Blood_Pressure,Cholesterol,Glucose_Level,Heart_Rate,Smoking_History,target 45,130,210,110,75,1,1 32,115,180,90,68,0,0 60,145,240,140,82,1,1 25,120,190,95,70,0,0 52,135,225,105,78,1,1 41,128,205,100,72,0,0 38,118,185,92,69,1,0 70,155,260,160,85,0,1 48,132,215,115,76,1,1 35,122,195,98,71,0,0'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 20:16:03,739 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 20:16:03,750 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 20:16:03,753 - [AutoDS-Enterprise] - INFO - [CONFIG] Input: Patient_Age,Blood_Pressure,Cholesterol,Glucose_Level,Heart_Rate,Smoking_History,target 45,130,210,110,75,1,1 32,115,180,90,68,0,0 60,145,240,140,82,1,1 25,120,190,95,70,0,0 52,135,225,105,78,1,1 41,128,205,100,72,0,0 38,118,185,92,69,1,0 70,155,260,160,85,0,1 48,132,215,115,76,1,1 35,122,195,98,71,0,0 | Target: target | Task: intel
+2026-02-24 20:16:03,753 - [AutoDS-Enterprise] - INFO - [1/1] Starting: Neural Intel Scan
+2026-02-24 20:16:03,755 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Neural Intel Scan
+2026-02-24 20:16:38,918 - [AutoDS-Enterprise] - INFO - [OK] Step 'Neural Intel Scan' completed in 35.16s
+2026-02-24 20:16:38,931 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 20:16:38,931 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 20:16:38,953 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 20:16:38,955 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'Patient_Age,Blood_Pressure,Cholesterol,Glucose_Level,Heart_Rate,Smoking_History,target 45,130,210,110,75,1,1 32,115,180,90,68,0,0 60,145,240,140,82,1,1 25,120,190,95,70,0,0 52,135,225,105,78,1,1 41,128,205,100,72,0,0 38,118,185,92,69,1,0 70,155,260,160,85,0,1 48,132,215,115,76,1,1 35,122,195,98,71,0,0'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 23:13:47,337 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 23:13:47,341 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 23:13:47,354 - [AutoDS-Enterprise] - INFO - [INGEST] Raw stream detected. Buffering to: data\neural_ingest.csv
+2026-02-24 23:13:47,365 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target | Task: full
+2026-02-24 23:13:47,365 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 23:13:47,365 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 23:15:01,353 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 73.99s
+2026-02-24 23:15:01,355 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-24 23:15:01,355 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-24 23:15:05,250 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.89s
+2026-02-24 23:15:05,250 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-24 23:15:05,250 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-24 23:15:30,405 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 25.15s
+2026-02-24 23:15:30,405 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-24 23:15:30,407 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-24 23:15:39,813 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 9.41s
+2026-02-24 23:15:39,813 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-24 23:15:39,813 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-24 23:16:43,614 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 63.80s
+2026-02-24 23:16:43,616 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-24 23:16:43,616 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-24 23:18:02,080 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 78.46s
+2026-02-24 23:18:02,080 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-24 23:18:02,080 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 23:18:02,082 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-24 23:18:02,082 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'data\neural_ingest.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-24 23:43:51,855 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-24 23:43:51,855 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-24 23:43:51,860 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: Start Backend: Phir se ye command chalayain: python C:\Users\muham\Desktop\AutoDS-Hackathon\bridge_server.py | Target: target | Task: full
+2026-02-24 23:43:51,860 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-24 23:43:51,860 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-24 23:44:15,157 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Data Intelligence Pre-Scan: Traceback (most recent call last):
+  File "C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\intel_scan.py", line 100, in scan_intelligence
+    with open(output_json, 'w') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: 'Backend:'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\intel_scan.py", line 116, in <module>
+    scan_intelligence(sys.argv[1], sys.argv[2])
+  File "C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\intel_scan.py", line 108, in scan_intelligence
+    with open(output_json, 'w') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: 'Backend:'
+
+2026-02-24 23:44:15,158 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 00:07:01,170 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 00:07:01,172 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 00:07:01,178 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: C:\Users\muham\Desktop\AutoDS-Hackathon\Hard_Store_Data.csv | Target: target | Task: full
+2026-02-25 00:07:01,180 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 00:07:01,180 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 00:07:55,367 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 54.19s
+2026-02-25 00:07:55,367 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 00:07:55,367 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 00:07:58,095 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.73s
+2026-02-25 00:07:58,096 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 00:07:58,096 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 00:08:09,094 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 11.00s
+2026-02-25 00:08:09,095 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 00:08:09,096 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 00:08:42,810 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 33.71s
+2026-02-25 00:08:42,810 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-25 00:08:42,812 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-25 00:09:42,845 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 60.03s
+2026-02-25 00:09:42,852 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-25 00:09:42,852 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-25 00:10:48,247 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 65.39s
+2026-02-25 00:10:48,255 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-25 00:10:48,255 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 00:10:48,257 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-25 00:10:48,266 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'C:\Users\muham\Desktop\AutoDS-Hackathon\Hard_Store_Data.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 00:22:43,732 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 00:22:43,755 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 00:22:43,761 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector:  Patient_ID	Age	Gender	Diagnosis	Lab_Test_Result	Admission_Date	Discharge_Date	Length_of_Stay	Outcome P001	45	Male	Diabetes Type II	HbA1c: 8.2%	2025-01-10	2025-01-15	5 days	Stable P002	32	Female	Pneumonia	WBC: 12,000	2025-02-01	2025-02-07	6 days	Recovered P003	60	Male	Hypertension	BP: 160/100	2025-02-05	2025-02-06	1 day	Stable P004	27	Female	Appendicitis	CRP: 25 mg/L	2025-02-12	2025-02-15	3 days	Surgery P005	50	Male	Heart Failure	BNP: 450 pg/mL	2025-02-20	2025-02-28	8 days	Critical | Target: target | Task: full
+2026-02-25 00:22:43,762 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 00:22:43,762 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 00:22:53,467 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 9.71s
+2026-02-25 00:22:53,467 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 00:22:53,467 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 00:23:09,083 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 15.62s
+2026-02-25 00:23:09,083 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 00:23:09,084 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 00:24:13,612 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 64.53s
+2026-02-25 00:24:13,613 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 00:24:13,624 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 00:24:25,792 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 12.17s
+2026-02-25 00:24:25,792 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-25 00:24:25,792 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-25 00:24:39,148 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 13.35s
+2026-02-25 00:24:39,149 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-25 00:24:39,154 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-25 00:25:37,494 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 58.34s
+2026-02-25 00:25:37,497 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-25 00:25:37,499 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 00:25:37,500 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-25 00:25:37,500 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed ' Patient_ID	Age	Gender	Diagnosis	Lab_Test_Result	Admission_Date	Discharge_Date	Length_of_Stay	Outcome P001	45	Male	Diabetes Type II	HbA1c: 8.2%	2025-01-10	2025-01-15	5 days	Stable P002	32	Female	Pneumonia	WBC: 12,000	2025-02-01	2025-02-07	6 days	Recovered P003	60	Male	Hypertension	BP: 160/100	2025-02-05	2025-02-06	1 day	Stable P004	27	Female	Appendicitis	CRP: 25 mg/L	2025-02-12	2025-02-15	3 days	Surgery P005	50	Male	Heart Failure	BNP: 450 pg/mL	2025-02-20	2025-02-28	8 days	Critical'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 00:52:06,632 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 00:52:06,654 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 00:52:06,661 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 00:52:06,666 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target | Task: full
+2026-02-25 00:52:06,670 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 00:52:06,671 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 00:52:23,987 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 17.31s
+2026-02-25 00:52:23,988 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 00:52:23,988 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 00:52:25,641 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 1.65s
+2026-02-25 00:52:25,641 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 00:52:25,641 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 00:52:30,424 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 4.78s
+2026-02-25 00:52:30,425 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 00:52:30,426 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 00:52:36,531 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): 
+2026-02-25 00:52:36,533 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 00:54:16,373 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 00:54:16,387 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 00:54:16,389 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 00:54:16,392 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target | Task: intel
+2026-02-25 00:54:16,393 - [AutoDS-Enterprise] - INFO - [1/1] Starting: Neural Intel Scan
+2026-02-25 00:54:16,393 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Neural Intel Scan
+2026-02-25 00:55:07,144 - [AutoDS-Enterprise] - INFO - [OK] Step 'Neural Intel Scan' completed in 50.75s
+2026-02-25 00:55:07,146 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-25 00:55:07,148 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 00:55:07,151 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-25 00:55:07,163 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'data\neural_ingest.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 01:02:32,544 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 01:02:32,547 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 01:02:32,548 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 01:02:36,197 - [AutoDS-Enterprise] - INFO - [AGENT] Objective discovery: 'target' not found. Mapping to 'Target_Buy_Again AMZ_001' for neural training.
+2026-02-25 01:02:36,197 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: Target_Buy_Again AMZ_001 | Task: full
+2026-02-25 01:02:36,198 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 01:02:36,198 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 01:02:45,194 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 9.00s
+2026-02-25 01:02:45,194 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 01:02:45,194 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 01:02:47,197 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.00s
+2026-02-25 01:02:47,198 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 01:02:47,198 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 01:03:22,773 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 35.57s
+2026-02-25 01:03:22,786 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 01:03:22,792 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 01:04:06,372 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): 
+2026-02-25 01:04:06,373 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 01:15:15,387 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 01:15:15,387 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 01:15:15,388 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 01:15:15,398 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 01:15:15,400 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 01:15:31,254 - [AutoDS-Enterprise] - INFO - [AGENT] Objective discovery: 'target' not found. Mapping to 'Target_Buy_Again' for neural training.
+2026-02-25 01:15:31,267 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: Target_Buy_Again | Task: full
+2026-02-25 01:15:31,283 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 01:15:31,285 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 01:15:43,378 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 12.08s
+2026-02-25 01:15:43,378 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 01:15:43,378 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 01:15:46,786 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.41s
+2026-02-25 01:15:46,787 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 01:15:46,787 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 01:15:53,023 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 6.24s
+2026-02-25 01:15:53,023 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 01:15:53,023 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 01:15:58,609 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+Error during training: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+2026-02-25 01:15:58,609 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 11:34:32,031 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 11:34:32,034 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 11:34:32,039 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 11:34:32,041 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 11:34:32,041 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 11:34:52,145 - [AutoDS-Enterprise] - INFO - [AGENT] Objective discovery: 'target' not found. Mapping to 'Target_Buy_Again' for neural training.
+2026-02-25 11:34:52,146 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: Target_Buy_Again | Task: full
+2026-02-25 11:34:52,146 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 11:34:52,146 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 11:35:34,389 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 42.24s
+2026-02-25 11:35:34,389 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 11:35:34,390 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 11:35:50,517 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 16.13s
+2026-02-25 11:35:50,519 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 11:35:50,525 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 11:36:28,998 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 38.47s
+2026-02-25 11:36:28,998 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 11:36:28,998 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 11:39:12,534 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 163.53s
+2026-02-25 11:39:12,534 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-25 11:39:12,534 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-25 11:39:21,773 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 9.24s
+2026-02-25 11:39:21,773 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-25 11:39:21,773 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-25 11:40:14,974 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Report Generation & Export: [REPORTER] Generating Premium Mission Report from data/evaluation.csv...
+[ERROR] Reporting Engine Failed: Not enough horizontal space to render a single character
+
+C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py:36: DeprecationWarning: Substituting font arial by core font helvetica - This is deprecated since v2.7.8, and will soon be removed
+  pdf.set_font("Arial", 'B', 24)
+C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py:38: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=1 use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+  pdf.cell(0, 10, "ATLAS MISSION INTELLIGENCE REPORT", 0, 1, 'C')
+C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py:39: DeprecationWarning: Substituting font arial by core font helvetica - This is deprecated since v2.7.8, and will soon be removed
+  pdf.set_font("Arial", 'I', 8)
+C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py:40: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=1 use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+  pdf.cell(0, 10, f"AUTHENTICATED VIA MCP CORE | TIMESTAMP: {pd.Timestamp.now()}", 0, 1, 'C')
+C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py:46: DeprecationWarning: Substituting font arial by core font helvetica - This is deprecated since v2.7.8, and will soon be removed
+  pdf.set_font("Arial", 'B', 14)
+C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py:47: DeprecationWarning: The parameter "ln" is deprecated since v2.5.2. Instead of ln=1 use new_x=XPos.LMARGIN, new_y=YPos.NEXT.
+  pdf.cell(0, 10, "1. NEURAL INTEL SCAN RESULTS", 0, 1, 'L')
+C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py:48: DeprecationWarning: Substituting font arial by core font helvetica - This is deprecated since v2.7.8, and will soon be removed
+  pdf.set_font("Arial", '', 10)
+Traceback (most recent call last):
+  File "C:\Users\muham\Desktop\AutoDS-Hackathon\mcp_servers\reporter.py", line 53, in generate_report
+    pdf.multi_cell(0, 6, f"Observations: {', '.join(insights)}")
+  File "C:\Users\muham\AppData\Local\Programs\Python\Python311\Lib\site-packages\fpdf\fpdf.py", line 283, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\muham\AppData\Local\Programs\Python\Python311\Lib\site-packages\fpdf\deprecation.py", line 36, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\muham\AppData\Local\Programs\Python\Python311\Lib\site-packages\fpdf\fpdf.py", line 4918, in multi_cell
+    text_line = multi_line_break.get_line()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\muham\AppData\Local\Programs\Python\Python311\Lib\site-packages\fpdf\line_break.py", line 851, in get_line
+    raise FPDFException(
+fpdf.errors.FPDFException: Not enough horizontal space to render a single character
+2026-02-25 11:40:14,979 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 11:44:46,984 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 11:44:46,985 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 11:44:46,992 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 11:44:46,992 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 11:44:46,994 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 11:45:17,338 - [AutoDS-Enterprise] - INFO - [AGENT] Objective discovery: 'target' not found. Mapping to 'Target_Buy_Again' for neural training.
+2026-02-25 11:45:17,340 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: Target_Buy_Again | Task: intel
+2026-02-25 11:45:17,340 - [AutoDS-Enterprise] - INFO - [1/1] Starting: Neural Intel Scan
+2026-02-25 11:45:17,340 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Neural Intel Scan
+2026-02-25 11:45:43,089 - [AutoDS-Enterprise] - INFO - [OK] Step 'Neural Intel Scan' completed in 25.75s
+2026-02-25 11:45:43,171 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-25 11:45:43,173 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 11:45:43,176 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-25 11:45:43,177 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'data\neural_ingest.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 12:02:19,530 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 12:02:19,530 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 12:02:19,533 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 12:02:19,533 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 12:02:19,535 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 12:02:31,437 - [AutoDS-Enterprise] - INFO - [AGENT] Objective discovery: 'target' not found. Mapping to 'Target_Buy_Again' for neural training.
+2026-02-25 12:02:31,441 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: Target_Buy_Again | Task: full
+2026-02-25 12:02:31,447 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 12:02:31,453 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 12:03:27,318 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 55.86s
+2026-02-25 12:03:27,346 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 12:03:27,376 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 12:04:27,972 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 60.60s
+2026-02-25 12:04:27,988 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 12:04:28,003 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 12:05:47,398 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 79.38s
+2026-02-25 12:05:47,399 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 12:05:47,408 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 12:12:54,760 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 427.35s
+2026-02-25 12:12:54,771 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-25 12:12:54,771 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-25 12:15:28,495 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 153.72s
+2026-02-25 12:15:28,512 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-25 12:15:28,522 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-25 12:16:59,898 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 91.38s
+2026-02-25 12:16:59,898 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-25 12:16:59,898 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 12:16:59,898 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-25 12:16:59,899 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'data\neural_ingest.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 13:00:15,932 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 13:00:15,934 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 13:00:15,936 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 13:00:15,937 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 13:00:15,937 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 13:00:39,585 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target | Task: full
+2026-02-25 13:00:39,586 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 13:00:39,586 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 13:01:12,254 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 32.67s
+2026-02-25 13:01:12,266 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 13:01:12,274 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 13:01:34,946 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 22.67s
+2026-02-25 13:01:34,952 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 13:01:34,954 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 13:01:44,749 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 9.79s
+2026-02-25 13:01:44,750 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 13:01:44,751 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 13:01:52,418 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+Error during training: Target column 'target' not found in dataset.
+2026-02-25 13:01:52,551 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 13:02:36,767 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 13:02:36,844 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 13:02:36,849 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 13:02:36,852 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 13:02:36,853 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 13:03:12,045 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target | Task: full
+2026-02-25 13:03:12,115 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 13:03:12,130 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 13:03:30,881 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 18.69s
+2026-02-25 13:03:30,883 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 13:03:30,883 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 13:03:34,262 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.38s
+2026-02-25 13:03:34,265 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 13:03:34,267 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 13:03:59,637 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 25.37s
+2026-02-25 13:03:59,643 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 13:03:59,651 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 13:04:25,652 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+Error during training: Target column 'target' not found in dataset.
+2026-02-25 13:04:25,657 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 13:07:26,427 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 13:07:26,428 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 13:07:26,429 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 13:07:26,429 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 13:07:26,430 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 13:07:31,569 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target | Task: full
+2026-02-25 13:07:31,571 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 13:07:31,571 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 13:07:37,693 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 6.12s
+2026-02-25 13:07:37,693 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 13:07:37,693 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 13:07:39,907 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.21s
+2026-02-25 13:07:39,908 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 13:07:39,908 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 13:07:46,374 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 6.47s
+2026-02-25 13:07:46,375 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 13:07:46,375 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 13:07:55,758 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+Error during training: Target column 'target' not found in dataset.
+2026-02-25 13:07:55,760 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 13:29:06,934 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 13:29:06,942 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 13:29:06,947 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 13:29:06,947 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 10 columns found.
+2026-02-25 13:29:06,948 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 13:29:26,705 - [AutoDS-Enterprise] - INFO - [AGENT] Objective discovery: 'target' not found. Mapping to 'previous_defaults' for neural training.
+2026-02-25 13:29:26,705 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: previous_defaults | Task: full
+2026-02-25 13:29:26,706 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 13:29:26,706 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 13:29:31,723 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 5.02s
+2026-02-25 13:29:31,724 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 13:29:31,724 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 13:29:35,274 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.55s
+2026-02-25 13:29:35,275 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 13:29:35,275 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 13:29:42,931 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 7.66s
+2026-02-25 13:29:42,931 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 13:29:42,931 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 13:32:20,608 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 157.68s
+2026-02-25 13:32:20,612 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-25 13:32:20,612 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-25 13:32:51,535 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 30.92s
+2026-02-25 13:32:51,536 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-25 13:32:51,536 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-25 13:33:04,567 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 13.03s
+2026-02-25 13:33:04,568 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-25 13:33:04,568 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 13:33:04,569 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-25 13:33:04,569 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'data\neural_ingest.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 16:57:10,296 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 16:57:10,298 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 16:57:10,303 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-25 16:57:10,303 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 1 columns found.
+2026-02-25 16:57:10,304 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-25 16:57:36,432 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target | Task: full
+2026-02-25 16:57:36,433 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 16:57:36,434 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 16:58:00,925 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 24.49s
+2026-02-25 16:58:00,925 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 16:58:00,925 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 16:58:04,279 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.35s
+2026-02-25 16:58:04,280 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 16:58:04,280 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 16:58:42,385 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 38.10s
+2026-02-25 16:58:42,385 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 16:58:42,385 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 16:59:26,107 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+Error during training: Target column 'target' not found in dataset.
+2026-02-25 16:59:26,155 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-25 17:21:20,986 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-25 17:21:20,986 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-25 17:21:58,327 - [AutoDS-Enterprise] - INFO - [AGENT] Objective discovery: 'target' not found. Mapping to 'Target_Loyalty' for neural training.
+2026-02-25 17:21:58,327 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: C:\Users\muham\Desktop\AutoDS-Hackathon\Hard_Store_Data.csv | Target: Target_Loyalty | Task: full
+2026-02-25 17:21:58,327 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-25 17:21:58,328 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-25 17:22:04,670 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 6.34s
+2026-02-25 17:22:04,670 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-25 17:22:04,670 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-25 17:22:07,969 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.30s
+2026-02-25 17:22:07,969 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-25 17:22:07,969 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-25 17:22:16,640 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 8.67s
+2026-02-25 17:22:16,640 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-25 17:22:16,640 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-25 17:23:43,291 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 86.65s
+2026-02-25 17:23:43,296 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-25 17:23:43,296 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-25 17:24:01,814 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 18.52s
+2026-02-25 17:24:01,814 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-25 17:24:01,814 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-25 17:24:13,916 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 12.10s
+2026-02-25 17:24:13,918 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-25 17:24:13,919 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-25 17:24:13,920 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-25 17:24:13,920 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'C:\Users\muham\Desktop\AutoDS-Hackathon\Hard_Store_Data.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-26 10:23:21,351 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-26 10:23:21,353 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-26 10:23:21,357 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-26 10:23:21,358 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 14 columns found.
+2026-02-26 10:23:21,359 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-26 10:23:44,645 - [AutoDS-Enterprise] - INFO - [AGENT-T3] Last-column fallback. Target locked: 'target_fraud'
+2026-02-26 10:23:44,647 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: target_fraud | Task: full
+2026-02-26 10:23:44,648 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-26 10:23:44,650 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-26 10:24:21,948 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 37.30s
+2026-02-26 10:24:21,949 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-26 10:24:21,949 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-26 10:24:45,950 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 24.00s
+2026-02-26 10:24:45,951 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-26 10:24:45,958 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-26 10:28:19,700 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 213.74s
+2026-02-26 10:28:19,711 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-26 10:28:19,712 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-26 10:33:05,337 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+🚀 AutoGluon detected! Starting AutoML training...
+Error during training: With n_samples=0, test_size=0.2 and train_size=None, the resulting train set will be empty. Adjust any of the aforementioned parameters.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       1.20 GB / 7.88 GB (15.2%)
+Disk Space Avail:   20.03 GB / 106.71 GB (18.8%)
+===================================================
+Presets specified: ['medium_quality']
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 60s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    14
+Train Data Columns: 10
+Label Column:       target_fraud
+AutoGluon infers your prediction problem is: 'multiclass' (because dtype of label-column == object).
+	First 10 (of 14) unique label values:  ['300', '0 1016', '350', '51000', '313', '120000', '1', '20', '15', 'K88']
+	If 'multiclass' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       multiclass
+Preprocessing data ...
+Warning: Updated label_count_threshold from 10 to 1 to avoid cutting too many classes.
+Train Data Class Count: 14
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    1171.63 MB
+	Train Data (Original)  Memory Usage: 0.01 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+		Fitting AsTypeFeatureGenerator...
+	Stage 2 Generators:
+		Fitting FillNaFeatureGenerator...
+	Stage 3 Generators:
+		Fitting CategoryFeatureGenerator...
+			Fitting CategoryMemoryMinimizeFeatureGenerator...
+	Stage 4 Generators:
+		Fitting DropUniqueFeatureGenerator...
+	Stage 5 Generators:
+		Fitting DropDuplicatesFeatureGenerator...
+	Unused Original Features (Count: 2): ['is_foreign_transaction', 'random_noise_2']
+		These features were not used to generate any of the output features. Add a feature generator compatible with these features to utilize them.
+		Features can also be unused if they carry very little information, such as being categorical but having almost entirely unique values or being duplicates of other features.
+		These features do not need to be present at inference time.
+		('object', []) : 2 | ['is_foreign_transaction', 'random_noise_2']
+	Types of features in original data (raw dtype, special dtypes):
+		('object', []) : 8 | ['customer_id', 'monthly_income', 'transaction_amount', 'num_transactions_last_24h', 'account_age_days', ...]
+	Types of features in processed data (raw dtype, special dtypes):
+		('category', []) : 8 | ['customer_id', 'monthly_income', 'transaction_amount', 'num_transactions_last_24h', 'account_age_days', ...]
+	0.2s = Fit runtime
+	8 features in original data used to generate 8 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.26s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+2026-02-26 10:33:05,463 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 16:52:40,246 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 16:52:40,248 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 16:52:44,178 - [AutoDS-Enterprise] - INFO - [AGENT] Target column 'target' confirmed in dataset.
+2026-02-27 16:52:44,178 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: sample_dataset.csv | Target: target | Task: full
+2026-02-27 16:52:44,178 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 16:52:44,178 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 16:52:54,468 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 10.28s
+2026-02-27 16:52:54,468 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 16:52:54,468 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 16:53:00,205 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 5.74s
+2026-02-27 16:53:00,205 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 16:53:00,205 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 16:53:32,093 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 31.89s
+2026-02-27 16:53:32,093 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 16:53:32,093 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 16:54:38,610 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       0.81 GB / 7.88 GB (10.2%)
+Disk Space Avail:   18.67 GB / 106.71 GB (17.5%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    48
+Train Data Columns: 0
+Label Column:       target
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	2 unique label values:  [np.int64(1), np.int64(0)]
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       binary
+Preprocessing data ...
+Selected class <--> label mapping:  class 1 = 1, class 0 = 0
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    939.24 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.0s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.09s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 38, Val Rows: 10
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: LightGBMXT ... Training model for up to 14.91s of the 14.90s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.30s of the 14.29s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 13.74s of the 13.74s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 13.36s of the 13.35s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 12.69s of the 12.69s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 12.22s of the 12.21s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 11.32s of the 11.31s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: NeuralNetFastAI ... Training model for up to 11.11s of the 11.10s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 10.96s of the 10.95s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 10.76s of the 10.76s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 10.62s of the 10.61s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 4.62s ... Best model: None
+2026-02-27 16:54:38,610 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 17:13:18,205 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 17:13:18,206 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 17:13:20,616 - [AutoDS-Enterprise] - INFO - [AGENT] Target column 'target' confirmed in dataset.
+2026-02-27 17:13:20,616 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: sample_dataset.csv | Target: target | Task: full
+2026-02-27 17:13:20,616 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 17:13:20,616 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 17:13:25,539 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 4.92s
+2026-02-27 17:13:25,540 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 17:13:25,540 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 17:13:27,369 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 1.83s
+2026-02-27 17:13:27,369 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 17:13:27,371 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 17:13:36,062 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 8.69s
+2026-02-27 17:13:36,062 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 17:13:36,065 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 17:13:57,122 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       1.96 GB / 7.88 GB (24.9%)
+Disk Space Avail:   18.33 GB / 106.71 GB (17.2%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    48
+Train Data Columns: 0
+Label Column:       target
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	2 unique label values:  [np.int64(1), np.int64(0)]
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       binary
+Preprocessing data ...
+Selected class <--> label mapping:  class 1 = 1, class 0 = 0
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    2002.36 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.0s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.02s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 38, Val Rows: 10
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: LightGBMXT ... Training model for up to 14.98s of the 14.98s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.88s of the 14.88s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 14.75s of the 14.75s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 14.63s of the 14.63s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 14.53s of the 14.53s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 14.43s of the 14.43s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 14.29s of the 14.29s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: NeuralNetFastAI ... Training model for up to 14.16s of the 14.16s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 14.03s of the 14.03s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 13.90s of the 13.90s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 13.74s of the 13.74s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 1.4s ... Best model: None
+2026-02-27 17:13:57,125 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 17:21:58,367 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 17:21:58,367 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 17:22:00,420 - [AutoDS-Enterprise] - INFO - [AGENT] Target column 'target' confirmed in dataset.
+2026-02-27 17:22:00,420 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: sample_dataset.csv | Target: target | Task: full
+2026-02-27 17:22:00,420 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 17:22:00,420 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 17:22:04,086 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 3.67s
+2026-02-27 17:22:04,086 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 17:22:04,088 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 17:22:06,565 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.48s
+2026-02-27 17:22:06,565 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 17:22:06,565 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 17:22:11,266 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 4.70s
+2026-02-27 17:22:11,267 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 17:22:11,267 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 17:22:26,973 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       0.98 GB / 7.88 GB (12.4%)
+Disk Space Avail:   18.28 GB / 106.71 GB (17.1%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    48
+Train Data Columns: 0
+Label Column:       target
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	2 unique label values:  [np.int64(1), np.int64(0)]
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       binary
+Preprocessing data ...
+Selected class <--> label mapping:  class 1 = 1, class 0 = 0
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    981.68 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.0s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.07s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 38, Val Rows: 10
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: LightGBMXT ... Training model for up to 14.93s of the 14.92s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.61s of the 14.60s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 14.29s of the 14.28s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 14.04s of the 14.04s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 13.58s of the 13.57s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 13.26s of the 13.25s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 12.96s of the 12.95s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: NeuralNetFastAI ... Training model for up to 12.70s of the 12.69s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 12.54s of the 12.54s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 12.37s of the 12.37s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 12.24s of the 12.24s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 2.92s ... Best model: None
+2026-02-27 17:22:26,974 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 19:18:50,361 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 19:18:50,370 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 19:18:56,320 - [AutoDS-Enterprise] - INFO - [AGENT] Target column 'target' confirmed in dataset.
+2026-02-27 19:18:56,322 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: sample_dataset.csv | Target: target | Task: full
+2026-02-27 19:18:56,322 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 19:18:56,322 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 19:19:04,015 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 7.69s
+2026-02-27 19:19:04,015 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 19:19:04,015 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 19:19:12,809 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 8.79s
+2026-02-27 19:19:12,809 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 19:19:12,809 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 19:19:33,154 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 20.34s
+2026-02-27 19:19:33,154 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 19:19:33,155 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 19:20:19,342 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       1.08 GB / 7.88 GB (13.7%)
+Disk Space Avail:   17.86 GB / 106.71 GB (16.7%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    48
+Train Data Columns: 0
+Label Column:       target
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	2 unique label values:  [np.int64(1), np.int64(0)]
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       binary
+Preprocessing data ...
+Selected class <--> label mapping:  class 1 = 1, class 0 = 0
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    1059.66 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.1s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.14s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 38, Val Rows: 10
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: LightGBMXT ... Training model for up to 14.86s of the 14.85s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.22s of the 14.21s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 13.37s of the 13.36s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 12.33s of the 12.32s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 11.36s of the 11.35s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 10.63s of the 10.62s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 9.62s of the 9.61s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: NeuralNetFastAI ... Training model for up to 9.10s of the 9.09s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 8.54s of the 8.54s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 8.20s of the 8.19s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 8.02s of the 8.01s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 7.27s ... Best model: None
+2026-02-27 19:20:19,343 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 20:02:12,502 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 20:02:12,504 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 20:02:16,965 - [AutoDS-Enterprise] - INFO - [AGENT] Target column 'target' confirmed in dataset.
+2026-02-27 20:02:16,965 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: sample_dataset.csv | Target: target | Task: full
+2026-02-27 20:02:16,965 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 20:02:16,967 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 20:02:23,881 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 6.91s
+2026-02-27 20:02:23,881 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 20:02:23,881 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 20:02:30,939 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 7.06s
+2026-02-27 20:02:30,939 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 20:02:30,939 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 20:02:38,280 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 7.34s
+2026-02-27 20:02:38,280 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 20:02:38,281 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 20:03:25,010 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       0.54 GB / 7.88 GB (6.9%)
+Disk Space Avail:   17.74 GB / 106.71 GB (16.6%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    48
+Train Data Columns: 0
+Label Column:       target
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	2 unique label values:  [np.int64(1), np.int64(0)]
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       binary
+Preprocessing data ...
+Selected class <--> label mapping:  class 1 = 1, class 0 = 0
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    536.76 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.0s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.1s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 38, Val Rows: 10
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: LightGBMXT ... Training model for up to 14.90s of the 14.89s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.63s of the 14.63s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 14.36s of the 14.35s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 14.09s of the 14.09s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 13.57s of the 13.56s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 13.29s of the 13.29s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 12.98s of the 12.97s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: NeuralNetFastAI ... Training model for up to 12.73s of the 12.73s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 12.36s of the 12.35s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 12.02s of the 12.02s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 11.61s of the 11.60s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 3.78s ... Best model: None
+2026-02-27 20:03:25,012 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 21:29:59,858 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 21:29:59,862 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 21:30:04,067 - [AutoDS-Enterprise] - INFO - [AGENT] Target column 'target' confirmed in dataset.
+2026-02-27 21:30:04,068 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: sample_dataset.csv | Target: target | Task: full
+2026-02-27 21:30:04,070 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 21:30:04,070 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 21:30:18,955 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 14.89s
+2026-02-27 21:30:18,955 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 21:30:18,958 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 21:30:21,311 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.35s
+2026-02-27 21:30:21,311 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 21:30:21,311 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 21:30:27,095 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 5.78s
+2026-02-27 21:30:27,095 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 21:30:27,095 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 21:30:44,281 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       0.62 GB / 7.88 GB (7.9%)
+Disk Space Avail:   17.69 GB / 106.71 GB (16.6%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    48
+Train Data Columns: 0
+Label Column:       target
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	2 unique label values:  [np.int64(1), np.int64(0)]
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       binary
+Preprocessing data ...
+Selected class <--> label mapping:  class 1 = 1, class 0 = 0
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    655.85 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.0s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.03s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 38, Val Rows: 10
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: LightGBMXT ... Training model for up to 14.97s of the 14.96s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.84s of the 14.83s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 14.71s of the 14.71s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 14.60s of the 14.60s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 14.46s of the 14.46s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 14.31s of the 14.31s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 14.20s of the 14.20s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: NeuralNetFastAI ... Training model for up to 14.08s of the 14.07s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 13.93s of the 13.92s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 13.78s of the 13.78s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 13.62s of the 13.62s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 1.57s ... Best model: None
+2026-02-27 21:30:44,283 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 22:33:41,813 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 22:33:41,818 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 22:33:47,807 - [AutoDS-Enterprise] - WARNING - [AGENT] Target validation failed: 'utf-8' codec can't decode byte 0xe2 in position 10: invalid continuation byte
+2026-02-27 22:33:47,807 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: C:\Users\muham\Desktop\AutoDS-Hackathon\uploads\Solaris_ZFS_Guide.pdf | Target: target | Task: full
+2026-02-27 22:33:47,809 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 22:33:47,809 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 22:33:54,973 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 7.16s
+2026-02-27 22:33:54,973 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 22:33:54,973 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 22:33:57,365 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.39s
+2026-02-27 22:33:57,365 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 22:33:57,365 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 22:34:03,745 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 6.38s
+2026-02-27 22:34:03,745 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 22:34:03,745 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 22:34:29,592 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       1.03 GB / 7.88 GB (13.0%)
+Disk Space Avail:   17.65 GB / 106.71 GB (16.5%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    48
+Train Data Columns: 0
+Label Column:       target
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	2 unique label values:  [np.int64(1), np.int64(0)]
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       binary
+Preprocessing data ...
+Selected class <--> label mapping:  class 1 = 1, class 0 = 0
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    1025.73 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.0s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.04s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 38, Val Rows: 10
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: LightGBMXT ... Training model for up to 14.96s of the 14.96s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.81s of the 14.81s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 14.66s of the 14.66s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 14.48s of the 14.48s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 14.30s of the 14.30s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 14.09s of the 14.09s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 13.89s of the 13.89s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: NeuralNetFastAI ... Training model for up to 13.61s of the 13.61s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 13.33s of the 13.33s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 13.03s of the 13.03s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 12.74s of the 12.73s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 2.55s ... Best model: None
+2026-02-27 22:34:29,592 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 22:41:24,459 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 22:41:24,459 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 22:41:26,716 - [AutoDS-Enterprise] - WARNING - [AGENT] Target validation failed: 'utf-8' codec can't decode byte 0xe2 in position 10: invalid continuation byte
+2026-02-27 22:41:26,717 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: C:\Users\muham\Desktop\AutoDS-Hackathon\uploads\Solaris_ZFS_Guide.pdf | Target: target | Task: full
+2026-02-27 22:41:26,718 - [AutoDS-Enterprise] - INFO - [1/6] Starting: Data Intelligence Pre-Scan
+2026-02-27 22:41:26,718 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 22:41:29,550 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 2.83s
+2026-02-27 22:41:29,550 - [AutoDS-Enterprise] - INFO - [2/6] Starting: Data Cleaning & Validation
+2026-02-27 22:41:29,550 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 22:41:31,922 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 2.37s
+2026-02-27 22:41:31,925 - [AutoDS-Enterprise] - INFO - [3/6] Starting: Feature Engineering & Scaling
+2026-02-27 22:41:31,928 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 22:41:38,727 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 6.80s
+2026-02-27 22:41:38,727 - [AutoDS-Enterprise] - INFO - [4/6] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 22:41:38,729 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 22:42:14,418 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 35.69s
+2026-02-27 22:42:14,418 - [AutoDS-Enterprise] - INFO - [5/6] Starting: Model Evaluation & Audit
+2026-02-27 22:42:14,418 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-27 22:42:22,973 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 8.55s
+2026-02-27 22:42:22,973 - [AutoDS-Enterprise] - INFO - [6/6] Starting: Report Generation & Export
+2026-02-27 22:42:22,973 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-27 22:42:31,679 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 8.70s
+2026-02-27 22:42:31,680 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-27 22:42:31,680 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-27 22:42:31,680 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-27 22:42:31,680 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'C:\Users\muham\Desktop\AutoDS-Hackathon\uploads\Solaris_ZFS_Guide.pdf'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-27 23:30:23,490 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 23:30:23,491 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 23:30:25,420 - [AutoDS-Enterprise] - INFO - [AGENT-T1] Semantic match. Target locked: 'Status'
+2026-02-27 23:30:25,421 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: c:\Users\muham\Desktop\AutoDS-Hackathon\uploads\meta_data.csv | Target: Status | Task: full
+2026-02-27 23:30:25,421 - [AutoDS-Enterprise] - INFO - [1/7] Starting: Data Intelligence Pre-Scan
+2026-02-27 23:30:25,422 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 23:30:29,555 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 4.13s
+2026-02-27 23:30:29,555 - [AutoDS-Enterprise] - INFO - [2/7] Starting: Web Contextual Enrichment
+2026-02-27 23:30:29,555 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Web Contextual Enrichment
+2026-02-27 23:30:38,028 - [AutoDS-Enterprise] - INFO - [OK] Step 'Web Contextual Enrichment' completed in 8.47s
+2026-02-27 23:30:38,029 - [AutoDS-Enterprise] - INFO - [3/7] Starting: Data Cleaning & Validation
+2026-02-27 23:30:38,029 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 23:30:39,777 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 1.75s
+2026-02-27 23:30:39,777 - [AutoDS-Enterprise] - INFO - [4/7] Starting: Feature Engineering & Scaling
+2026-02-27 23:30:39,777 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 23:30:44,239 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 4.46s
+2026-02-27 23:30:44,239 - [AutoDS-Enterprise] - INFO - [5/7] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 23:30:44,240 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 23:31:16,827 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 32.59s
+2026-02-27 23:31:16,827 - [AutoDS-Enterprise] - INFO - [6/7] Starting: Model Evaluation & Audit
+2026-02-27 23:31:16,827 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-27 23:31:27,553 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 10.73s
+2026-02-27 23:31:27,553 - [AutoDS-Enterprise] - INFO - [7/7] Starting: Report Generation & Export
+2026-02-27 23:31:27,553 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-27 23:31:36,705 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 9.15s
+2026-02-27 23:31:36,705 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-27 23:31:36,705 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-27 23:31:36,705 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-27 23:31:36,705 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'c:\Users\muham\Desktop\AutoDS-Hackathon\uploads\meta_data.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-27 23:41:17,605 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 23:41:17,607 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 23:41:17,615 - [AutoDS-Enterprise] - INFO - [AGENT] Flattened stream detected. Initiating line-wrap reconstruction...
+2026-02-27 23:41:17,615 - [AutoDS-Enterprise] - INFO - [AGENT] Synthetic row structure recovered: 5 columns found.
+2026-02-27 23:41:17,615 - [AutoDS-Enterprise] - INFO - [INGEST] Raw reconnaissance data detected. Buffering to: data\neural_ingest.csv
+2026-02-27 23:41:21,379 - [AutoDS-Enterprise] - INFO - [AGENT-T3] Last-column fallback. Target locked: 'Footfall'
+2026-02-27 23:41:21,379 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: data\neural_ingest.csv | Target: Footfall | Task: full
+2026-02-27 23:41:21,379 - [AutoDS-Enterprise] - INFO - [1/7] Starting: Data Intelligence Pre-Scan
+2026-02-27 23:41:21,379 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 23:41:24,742 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 3.36s
+2026-02-27 23:41:24,742 - [AutoDS-Enterprise] - INFO - [2/7] Starting: Web Contextual Enrichment
+2026-02-27 23:41:24,742 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Web Contextual Enrichment
+2026-02-27 23:41:36,266 - [AutoDS-Enterprise] - INFO - [OK] Step 'Web Contextual Enrichment' completed in 11.52s
+2026-02-27 23:41:36,266 - [AutoDS-Enterprise] - INFO - [3/7] Starting: Data Cleaning & Validation
+2026-02-27 23:41:36,266 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 23:41:40,461 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 4.20s
+2026-02-27 23:41:40,462 - [AutoDS-Enterprise] - INFO - [4/7] Starting: Feature Engineering & Scaling
+2026-02-27 23:41:40,463 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 23:41:50,520 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 10.06s
+2026-02-27 23:41:50,522 - [AutoDS-Enterprise] - INFO - [5/7] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 23:41:50,523 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 23:42:20,409 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+[AGENT] Dataset too small. Synthesizing neural rows for training stability.
+[SYSTEM] AutoGluon detected! Starting rapid AutoML training...
+Error during training: No models were trained successfully during fit(). Inspect the log output or increase verbosity to determine why no models were fit. Alternatively, set `raise_on_no_models_fitted` to False during the fit call.
+
+Warning: path already exists! This predictor may overwrite an existing predictor! path="data/models"
+Verbosity: 2 (Standard Logging)
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.11.9
+Operating System:   Windows
+Platform Machine:   AMD64
+Platform Version:   10.0.26100
+CPU Count:          4
+Pytorch Version:    2.9.1+cpu
+CUDA Version:       CUDA is not available
+Memory Avail:       1.14 GB / 7.88 GB (14.4%)
+Disk Space Avail:   17.51 GB / 106.71 GB (16.4%)
+===================================================
+No presets specified! To achieve strong results with AutoGluon, it is recommended to use the available presets. Defaulting to `'medium'`...
+	Recommended Presets (For more details refer to https://auto.gluon.ai/stable/tutorials/tabular/tabular-essentials.html#presets):
+	presets='extreme'  : New in v1.5: The state-of-the-art for tabular data. Massively better than 'best' on datasets <100000 samples by using new Tabular Foundation Models (TFMs) meta-learned on https://tabarena.ai: TabPFNv2, TabICL, Mitra, TabDPT, and TabM. Requires a GPU and `pip install autogluon.tabular[tabarena]` to install TabPFN, TabICL, and TabDPT.
+	presets='best'     : Maximize accuracy. Recommended for most users. Use in competitions and benchmarks.
+	presets='best_v150': New in v1.5: Better quality than 'best' and 5x+ faster to train. Give it a try!
+	presets='high'     : Strong accuracy with fast inference speed.
+	presets='high_v150': New in v1.5: Better quality than 'high' and 5x+ faster to train. Give it a try!
+	presets='good'     : Good accuracy with very fast inference speed.
+	presets='medium'   : Fast training time, ideal for initial prototyping.
+Using hyperparameters preset: hyperparameters='default'
+Beginning AutoGluon training ... Time limit = 15s
+AutoGluon will save models to "C:\Users\muham\Desktop\AutoDS-Hackathon\data\models"
+Train Data Rows:    40
+Train Data Columns: 1
+Label Column:       Footfall
+AutoGluon infers your prediction problem is: 'multiclass' (because dtype of label-column == object).
+	3 unique label values:  ['Luxury', 'Tokyo', '1200 2024-05-20']
+	If 'multiclass' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+Problem Type:       multiclass
+Preprocessing data ...
+Train Data Class Count: 3
+Using Feature Generators to preprocess the data ...
+Fitting AutoMLPipelineFeatureGenerator...
+	Available Memory:                    1137.00 MB
+	Train Data (Original)  Memory Usage: 0.00 MB (0.0% of available memory)
+	Inferring data type of each feature based on column values. Set feature_metadata_in to manually specify special dtypes of the features.
+	Stage 1 Generators:
+	Stage 2 Generators:
+	Stage 3 Generators:
+	Stage 4 Generators:
+	Stage 5 Generators:
+	WARNING: No useful features were detected in the data! AutoGluon will train using 0 features, and will always predict the same value. Ensure that you are passing the correct data to AutoGluon!
+Fitting DummyFeatureGenerator...
+	Useless Original Features (Count: 1): ['context_latest_global_macro_']
+		These features carry no predictive signal and should be manually investigated.
+		This is typically a feature which has the same value for all rows.
+		These features do not need to be present at inference time.
+	Types of features in original data (raw dtype, special dtypes):
+	Types of features in processed data (raw dtype, special dtypes):
+		('int', []) : 1 | ['__dummy__']
+	0.0s = Fit runtime
+	0 features in original data used to generate 1 features in processed data.
+	Train Data (Processed) Memory Usage: 0.00 MB (0.0% of available memory)
+Data preprocessing and feature engineering runtime = 0.05s ...
+AutoGluon will gauge predictive performance using evaluation metric: 'accuracy'
+	To change this, specify the eval_metric parameter of Predictor()
+Automatically generating train/validation split with holdout_frac=0.2, Train Rows: 32, Val Rows: 8
+User-specified model hyperparameters to be fit:
+{
+	'NN_TORCH': [{}],
+	'GBM': [{'extra_trees': True, 'ag_args': {'name_suffix': 'XT'}}, {}, {'learning_rate': 0.03, 'num_leaves': 128, 'feature_fraction': 0.9, 'min_data_in_leaf': 3, 'ag_args': {'name_suffix': 'Large', 'priority': 0, 'hyperparameter_tune_kwargs': None}}],
+	'CAT': [{}],
+	'XGB': [{}],
+	'FASTAI': [{}],
+	'RF': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+	'XT': [{'criterion': 'gini', 'ag_args': {'name_suffix': 'Gini', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'entropy', 'ag_args': {'name_suffix': 'Entr', 'problem_types': ['binary', 'multiclass']}}, {'criterion': 'squared_error', 'ag_args': {'name_suffix': 'MSE', 'problem_types': ['regression', 'quantile']}}],
+}
+Fitting 11 L1 models, fit_strategy="sequential" ...
+Fitting model: NeuralNetFastAI ... Training model for up to 14.95s of the 14.94s of remaining time.
+	No valid features to train NeuralNetFastAI... Skipping this model.
+Fitting model: LightGBMXT ... Training model for up to 14.71s of the 14.70s of remaining time.
+	No valid features to train LightGBMXT... Skipping this model.
+Fitting model: LightGBM ... Training model for up to 14.32s of the 14.31s of remaining time.
+	No valid features to train LightGBM... Skipping this model.
+Fitting model: RandomForestGini ... Training model for up to 13.98s of the 13.98s of remaining time.
+	No valid features to train RandomForestGini... Skipping this model.
+Fitting model: RandomForestEntr ... Training model for up to 13.66s of the 13.65s of remaining time.
+	No valid features to train RandomForestEntr... Skipping this model.
+Fitting model: CatBoost ... Training model for up to 13.27s of the 13.27s of remaining time.
+	No valid features to train CatBoost... Skipping this model.
+Fitting model: ExtraTreesGini ... Training model for up to 12.99s of the 12.99s of remaining time.
+	No valid features to train ExtraTreesGini... Skipping this model.
+Fitting model: ExtraTreesEntr ... Training model for up to 12.70s of the 12.69s of remaining time.
+	No valid features to train ExtraTreesEntr... Skipping this model.
+Fitting model: XGBoost ... Training model for up to 12.32s of the 12.31s of remaining time.
+	No valid features to train XGBoost... Skipping this model.
+Fitting model: NeuralNetTorch ... Training model for up to 11.79s of the 11.78s of remaining time.
+	No valid features to train NeuralNetTorch... Skipping this model.
+Fitting model: LightGBMLarge ... Training model for up to 11.21s of the 11.21s of remaining time.
+	No valid features to train LightGBMLarge... Skipping this model.
+No base models to train on, skipping auxiliary stack level 2...
+Warning: AutoGluon did not successfully train any models
+AutoGluon training complete, total runtime = 4.31s ... Best model: None
+2026-02-27 23:42:20,943 - [AutoDS-Enterprise] - WARNING - [HEALER] Code crashed! Attempting to self-heal 'mcp_servers/trainer.py' using LLM...
+2026-02-27 23:42:24,287 - [AutoDS-Enterprise] - WARNING - [HEALER] Self-healing failed: 'choices'
+2026-02-27 23:42:24,287 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-27 23:51:00,307 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-27 23:51:00,308 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-27 23:51:05,267 - [AutoDS-Enterprise] - WARNING - [AGENT] Heuristic Brain failed: Error tokenizing data. C error: Expected 1 fields in line 6, saw 2
+
+2026-02-27 23:51:05,269 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: C:\Users\muham\Desktop\AutoDS-Hackathon\uploads\Oracle_10K_2024.pdf | Target: target | Task: full
+2026-02-27 23:51:05,269 - [AutoDS-Enterprise] - INFO - [1/7] Starting: Data Intelligence Pre-Scan
+2026-02-27 23:51:05,269 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-27 23:51:08,612 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 3.34s
+2026-02-27 23:51:08,613 - [AutoDS-Enterprise] - INFO - [2/7] Starting: Web Contextual Enrichment
+2026-02-27 23:51:08,613 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Web Contextual Enrichment
+2026-02-27 23:51:11,701 - [AutoDS-Enterprise] - INFO - [OK] Step 'Web Contextual Enrichment' completed in 3.08s
+2026-02-27 23:51:11,701 - [AutoDS-Enterprise] - INFO - [3/7] Starting: Data Cleaning & Validation
+2026-02-27 23:51:11,701 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-27 23:51:14,733 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 3.03s
+2026-02-27 23:51:14,733 - [AutoDS-Enterprise] - INFO - [4/7] Starting: Feature Engineering & Scaling
+2026-02-27 23:51:14,733 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-27 23:51:23,058 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 8.33s
+2026-02-27 23:51:23,058 - [AutoDS-Enterprise] - INFO - [5/7] Starting: Model Training (AutoGluon Ensemble)
+2026-02-27 23:51:23,058 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-27 23:51:35,180 - [AutoDS-Enterprise] - ERROR - [FAIL] Error in Model Training (AutoGluon Ensemble): Loading features from data/features.csv...
+Error during training: Target column 'target' not found in dataset.
+2026-02-27 23:51:35,663 - [AutoDS-Enterprise] - WARNING - [HEALER] Code crashed! Attempting to self-heal 'mcp_servers/trainer.py' using LLM...
+2026-02-27 23:51:37,823 - [AutoDS-Enterprise] - ERROR - [HEALER] API Error: {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-02-27 23:51:37,831 - [AutoDS-Enterprise] - ERROR - [FAILED] Pipeline execution failed. Check logs.
+2026-02-28 00:48:34,395 - [AutoDS-Enterprise] - INFO - [INIT] Initializing ROBOTIC AI CORE v1.0
+2026-02-28 00:48:34,397 - [AutoDS-Enterprise] - INFO - [BOOT] Starting AutoDS-MCP Agent in production mode
+2026-02-28 00:48:37,227 - [AutoDS-Enterprise] - INFO - [AGENT] Target column 'target' confirmed in dataset.
+2026-02-28 00:48:37,227 - [AutoDS-Enterprise] - INFO - [CONFIG] Input Vector: sample_dataset.csv | Target: target | Task: full
+2026-02-28 00:48:37,229 - [AutoDS-Enterprise] - INFO - [1/7] Starting: Data Intelligence Pre-Scan
+2026-02-28 00:48:37,229 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Intelligence Pre-Scan
+2026-02-28 00:48:43,115 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Intelligence Pre-Scan' completed in 5.89s
+2026-02-28 00:48:43,117 - [AutoDS-Enterprise] - INFO - [2/7] Starting: Web Contextual Enrichment
+2026-02-28 00:48:43,117 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Web Contextual Enrichment
+2026-02-28 00:48:57,983 - [AutoDS-Enterprise] - INFO - [OK] Step 'Web Contextual Enrichment' completed in 14.86s
+2026-02-28 00:48:57,983 - [AutoDS-Enterprise] - INFO - [3/7] Starting: Data Cleaning & Validation
+2026-02-28 00:48:57,983 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Data Cleaning & Validation
+2026-02-28 00:49:05,302 - [AutoDS-Enterprise] - INFO - [OK] Step 'Data Cleaning & Validation' completed in 7.32s
+2026-02-28 00:49:05,302 - [AutoDS-Enterprise] - INFO - [4/7] Starting: Feature Engineering & Scaling
+2026-02-28 00:49:05,305 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Feature Engineering & Scaling
+2026-02-28 00:49:16,823 - [AutoDS-Enterprise] - INFO - [OK] Step 'Feature Engineering & Scaling' completed in 11.52s
+2026-02-28 00:49:16,823 - [AutoDS-Enterprise] - INFO - [5/7] Starting: Model Training (AutoGluon Ensemble)
+2026-02-28 00:49:16,823 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Training (AutoGluon Ensemble)
+2026-02-28 00:49:49,160 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Training (AutoGluon Ensemble)' completed in 32.34s
+2026-02-28 00:49:49,162 - [AutoDS-Enterprise] - INFO - [6/7] Starting: Model Evaluation & Audit
+2026-02-28 00:49:49,162 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Model Evaluation & Audit
+2026-02-28 00:49:58,226 - [AutoDS-Enterprise] - INFO - [OK] Step 'Model Evaluation & Audit' completed in 9.06s
+2026-02-28 00:49:58,226 - [AutoDS-Enterprise] - INFO - [7/7] Starting: Report Generation & Export
+2026-02-28 00:49:58,226 - [AutoDS-Enterprise] - INFO - [STEP] Executing: Report Generation & Export
+2026-02-28 00:50:05,349 - [AutoDS-Enterprise] - INFO - [OK] Step 'Report Generation & Export' completed in 7.12s
+2026-02-28 00:50:05,349 - [AutoDS-Enterprise] - INFO - [SUCCESS] Pipeline completed successfully!
+2026-02-28 00:50:05,349 - [AutoDS-Enterprise] - INFO - [REPORT] Final Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf
+2026-02-28 00:50:05,349 - [AutoDS-Enterprise] - INFO - [UPLINK] Posting update to Moltbook (lablab submolt)...
+2026-02-28 00:50:05,349 - [AutoDS-Enterprise] - INFO - [MOLTBOOK] AutoDS-MCP successfully processed 'sample_dataset.csv'. AutoGluon ensemble training complete. Report: C:\Users\muham\Desktop\AutoDS-Hackathon\data\report.pdf

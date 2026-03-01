@@ -1,0 +1,22 @@
+{
+    "feature_importance": {},
+    "confusion_matrix": [
+        [
+            4,
+            0
+        ],
+        [
+            0,
+            6
+        ]
+    ],
+    "confusion_labels": [
+        "0",
+        "1"
+    ],
+    "actionable_insights": [
+        "Model is an ensemble. Feature weighting is distributed across sub-kernels."
+    ],
+    "target_col": "target",
+    "best_model": "XGBoost"
+}

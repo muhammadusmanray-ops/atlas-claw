@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+XGBoost,100.0,100.0,100.0,100.0
+CatBoost,100.0,100.0,100.0,100.0
+ExtraTreesEntr,100.0,100.0,100.0,100.0

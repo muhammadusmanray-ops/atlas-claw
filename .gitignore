@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/uploads/
+/tmp_voice/
+.env
+.idea/
+.vscode/
